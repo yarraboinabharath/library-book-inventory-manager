@@ -1,0 +1,16 @@
+{
+    "12": {
+        "book_id": "12",
+        "title": "Hero",
+        "author": "Pavan",
+        "total_copies": 5,
+        "issued_copies": 0
+    },
+    "1": {
+        "book_id": "1",
+        "title": "hello",
+        "author": "Pavan",
+        "total_copies": 13,
+        "issued_copies": 1
+    }
+}
